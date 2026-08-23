@@ -15,7 +15,7 @@ export default defineConfig({
   // @ts-expect-error test is injected by vitest
   test: {
     environment: 'jsdom',
-    setupFiles: ['./apps/web/src/setupTests.ts'],
+    setupFiles: ['./src/setupTests.ts'],
     globals: true,
   },
 })
