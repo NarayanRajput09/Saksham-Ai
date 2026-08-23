@@ -10,6 +10,7 @@ import { Progress } from '@/components/ui/progress';
 import { useAppContext } from '@/context/AppContext';
 import { registerUser } from '@/lib/api/auth';
 import { toast } from 'sonner';
+import { Logo } from '@/components/ui-custom/Logo';
 
 export const Register = () => {
   const navigate = useNavigate();
@@ -100,7 +101,10 @@ export const Register = () => {
 
   return (
     <div className="container mx-auto px-4 py-8 md:py-16 max-w-3xl">
-      <div className="mb-8">
+      <div className="flex justify-center mb-6">
+        <Logo size="lg" />
+      </div>
+      <div className="mb-8 text-center">
         <h1 className="text-3xl font-bold mb-2">Create Your Profile</h1>
         <p className="text-muted-foreground">Step {step} of {totalSteps}</p>
         <Progress value={(step / totalSteps) * 100} className="mt-4" />

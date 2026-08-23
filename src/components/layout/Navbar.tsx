@@ -47,7 +47,7 @@ export const Navbar = () => {
       }`}
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-8">
-        <Link to="/" aria-label="Saksham AI Home" className="shrink-0 flex items-center">
+        <Link to="/" aria-label="Saksham Sathi Home" className="shrink-0 flex items-center">
           <Logo />
         </Link>
         
@@ -110,7 +110,10 @@ export const Navbar = () => {
           <div className="hidden md:flex gap-4">
             {!workspaceMode && !isRegistered ? (
               <>
-                <Link to="/register" className={buttonVariants({ size: "lg", variant: "ghost", className: "hover:bg-primary/10 transition-colors text-base font-semibold px-5" })}>
+                <Link to="/login" className={buttonVariants({ size: "lg", variant: "ghost", className: "hover:bg-primary/10 transition-colors text-base font-semibold px-5" })}>
+                  Login
+                </Link>
+                <Link to="/register" className={buttonVariants({ size: "lg", variant: "default", className: "transition-colors text-base font-semibold px-5" })}>
                   {t('nav.get_started')}
                 </Link>
               </>

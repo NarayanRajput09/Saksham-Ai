@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { render } from '@testing-library/react';
 import { describe, it, expect } from 'vitest';
 import { BrowserRouter } from 'react-router-dom';
 import { AppProvider } from './context/AppContext';
@@ -10,7 +10,7 @@ import { Navbar } from './components/layout/Navbar';
 
 describe('Navbar Component', () => {
   it('renders without crashing', () => {
-    render(
+    const { getByRole } = render(
       <AccessibilityProvider>
         <LanguageProvider>
           <OfflineProvider>
@@ -25,6 +25,6 @@ describe('Navbar Component', () => {
         </LanguageProvider>
       </AccessibilityProvider>
     );
-    expect(screen.getByRole('navigation')).toBeInTheDocument();
+    expect(getByRole('navigation')).toBeDefined();
   });
 });

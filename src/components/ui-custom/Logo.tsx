@@ -1,42 +1,67 @@
 import React from 'react';
-import { Heart, Lightbulb } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { useAccessibility } from '@/context/AccessibilityContext';
 
-export const Logo = () => {
+interface LogoProps {
+  className?: string;
+  size?: 'sm' | 'md' | 'lg' | 'xl';
+  showText?: boolean;
+  withContainer?: boolean;
+}
+
+export const Logo: React.FC<LogoProps> = ({ 
+  className = '', 
+  size = 'md',
+  showText = false,
+  withContainer = true,
+}) => {
   const { prefs } = useAccessibility();
-  
+
+  // Size mappings
+  const heightClasses = {
+    sm: 'h-8',
+    md: 'h-11 md:h-12',
+    lg: 'h-14 md:h-16',
+    xl: 'h-20 md:h-24',
+  };
+
+  const containerPadding = {
+    sm: 'p-1 rounded-lg',
+    md: 'p-1.5 rounded-xl',
+    lg: 'p-2 rounded-2xl',
+    xl: 'p-3 rounded-2xl',
+  };
+
   return (
-    <div className="flex items-center gap-2 group">
-      <div className="relative flex items-center justify-center w-12 h-12 shrink-0">
-        <motion.div
-          animate={prefs.reducedMotion ? {} : { 
-            scale: [1, 1.05, 1],
-          }}
-          transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute inset-0 flex items-center justify-center"
-        >
-          <Heart className="w-12 h-12 text-blue-500 fill-blue-500/20 drop-shadow-[0_0_10px_rgba(59,130,246,0.5)]" strokeWidth={1.5} />
-        </motion.div>
-        <motion.div
-          animate={prefs.reducedMotion ? {} : { 
-            opacity: [0.7, 1, 0.7],
-          }}
-          transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-          className="relative z-10 flex items-center justify-center"
-        >
-          <Lightbulb className="w-6 h-6 text-yellow-300 fill-yellow-200 drop-shadow-[0_0_8px_rgba(253,224,71,0.8)] mt-0.5" />
-        </motion.div>
+    <motion.div 
+      whileHover={prefs.reducedMotion ? {} : { scale: 1.03 }}
+      transition={{ duration: 0.2 }}
+      className={`flex items-center gap-3 shrink-0 ${className}`}
+    >
+      <div 
+        className={`relative flex items-center justify-center transition-all ${
+          withContainer 
+            ? `bg-white dark:bg-white/95 ${containerPadding[size]} shadow-sm dark:shadow-[0_0_20px_rgba(255,255,255,0.15)] border border-slate-200/80 dark:border-white/30` 
+            : ''
+        }`}
+      >
+        <img 
+          src="/logo.png" 
+          alt="Saksham Sathi — Saath Chalenge, Aage Badhenge" 
+          className={`${heightClasses[size]} w-auto object-contain shrink-0`}
+        />
       </div>
-      
-      <div className="flex flex-col justify-center shrink-0">
-        <span className="whitespace-nowrap text-2xl md:text-3xl font-extrabold tracking-tight leading-none text-transparent bg-clip-text bg-gradient-to-r from-blue-700 to-teal-500 dark:from-blue-400 dark:to-teal-300">
-          Saksham AI
-        </span>
-        <span className="whitespace-nowrap text-[0.65rem] md:text-[0.7rem] font-bold tracking-[0.15em] text-slate-500 dark:text-slate-400 uppercase mt-0.5 hidden sm:block leading-none">
-          Empowering Every Ability
-        </span>
-      </div>
-    </div>
+
+      {showText && (
+        <div className="flex flex-col justify-center shrink-0">
+          <span className="whitespace-nowrap text-xl md:text-2xl font-extrabold tracking-tight leading-none text-foreground">
+            Saksham <span className="text-emerald-500">Sathi</span>
+          </span>
+          <span className="whitespace-nowrap text-[0.65rem] md:text-[0.7rem] font-semibold tracking-wider text-muted-foreground uppercase mt-0.5">
+            Saath Chalenge, Aage Badhenge
+          </span>
+        </div>
+      )}
+    </motion.div>
   );
 };

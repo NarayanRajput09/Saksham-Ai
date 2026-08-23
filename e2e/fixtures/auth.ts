@@ -12,7 +12,7 @@ export const dismissA11yWizard = async (page: any) => {
 
 export const test = base.extend({
   // Fixture: pre-logged-in user context
-  authenticatedUser: async ({ page }, use) => {
+  authenticatedUser: async ({ page }, provide) => {
     const user = {
       email: 'demo.user@saksham.ai',
       password: 'sakshamUser2026',
@@ -29,11 +29,11 @@ export const test = base.extend({
     // Wait for the dashboard redirect
     await page.waitForURL('**/dashboard');
 
-    await use(user);
+    await provide(user);
   },
 
   // Fixture: pre-logged-in admin context
-  authenticatedAdmin: async ({ page }, use) => {
+  authenticatedAdmin: async ({ page }, provide) => {
     const admin = {
       email: 'demo.admin@saksham.ai',
       password: 'sakshamAdmin2026',
@@ -49,7 +49,7 @@ export const test = base.extend({
     // Wait for redirect
     await page.waitForURL('**/dashboard');
 
-    await use(admin);
+    await provide(admin);
   },
 });
 

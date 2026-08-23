@@ -50,7 +50,7 @@ export const Dashboard = () => {
               Good Evening, <span className="text-primary">Rahul 👋</span>
             </h1>
             <p className="text-xl text-muted-foreground mb-6">
-              Welcome back to Saksham AI. You have <strong className="text-foreground">5 new opportunities</strong>, <strong className="text-foreground">2 upcoming events</strong>, and <strong className="text-foreground">1 learning milestone</strong> waiting for you.
+              Welcome back to Saksham Sathi. You have <strong className="text-foreground">5 new opportunities</strong>, <strong className="text-foreground">2 upcoming events</strong>, and <strong className="text-foreground">1 learning milestone</strong> waiting for you.
             </p>
             <div className="flex flex-wrap gap-2 mb-6">
               <Badge variant="secondary" className="bg-emerald-500/15 text-emerald-600 hover:bg-emerald-500/25 border-none px-3 py-1"><CheckCircle2 className="w-3 h-3 mr-1" /> Remote Work</Badge>
@@ -64,7 +64,7 @@ export const Dashboard = () => {
           </div>
           
           <div className="grid grid-cols-2 gap-4">
-            <Card className="bg-white/50 dark:bg-[#0F1726]/80 backdrop-blur-md border-primary/20 shadow-lg">
+            <Card className="bg-white/50 dark:bg-slate-900/50 backdrop-blur-md border-primary/20 shadow-lg">
               <CardContent className="p-6">
                 <div className="flex justify-between items-start mb-2">
                   <div className="p-2 bg-primary/10 rounded-lg"><Activity className="w-5 h-5 text-primary" /></div>
@@ -75,7 +75,7 @@ export const Dashboard = () => {
               </CardContent>
             </Card>
             
-            <Card className="bg-white/50 dark:bg-[#0F1726]/80 backdrop-blur-md border-indigo-500/20 shadow-lg">
+            <Card className="bg-white/50 dark:bg-slate-900/50 backdrop-blur-md border-indigo-500/20 shadow-lg">
               <CardContent className="p-6">
                 <div className="flex justify-between items-start mb-2">
                   <div className="p-2 bg-indigo-500/10 rounded-lg"><Sparkles className="w-5 h-5 text-indigo-500" /></div>
