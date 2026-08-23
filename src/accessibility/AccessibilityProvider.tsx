@@ -25,6 +25,14 @@ export const AccessibilityProvider: React.FC<{ children: React.ReactNode }> = ({
     
     const root = document.documentElement;
     
+    // Dark mode root class handling
+    const isDark = !!(prefs.darkMode || prefs.highContrast || prefs.profile.visual);
+    if (isDark) {
+      root.classList.add('dark');
+    } else {
+      root.classList.remove('dark');
+    }
+
     // Evaluate smart profiles overrides
     // High contrast
     if (prefs.highContrast || prefs.profile.visual) {
@@ -127,9 +135,7 @@ export const AccessibilityProvider: React.FC<{ children: React.ReactNode }> = ({
 
   return (
     <AccessibilityContext.Provider value={value}>
-      <div className={prefs.darkMode || prefs.highContrast || prefs.profile.visual ? 'dark' : ''}>
-        {children}
-      </div>
+      {children}
     </AccessibilityContext.Provider>
   );
 };

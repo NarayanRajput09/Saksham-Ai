@@ -91,7 +91,7 @@ export const AccessibilityAudit = () => {
                   <motion.div 
                     animate={{ y: [-10, 10, -10] }}
                     transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-                    className="absolute -top-8 -right-8 bg-white dark:bg-slate-800 p-2 rounded-full shadow-lg border border-border"
+                    className="absolute -top-8 -right-8 bg-white dark:bg-[#162033] p-2 rounded-full shadow-lg border border-border/50 dark:border-white/[0.08]"
                   >
                     <Search className="h-6 w-6 text-emerald-500" />
                   </motion.div>
@@ -182,7 +182,7 @@ export const AccessibilityAudit = () => {
 
         <div className="grid md:grid-cols-3 gap-8">
           <motion.div variants={itemVariants} className="md:col-span-2 space-y-6">
-            <Card className="premium-card bg-white/90 dark:bg-slate-900/90 overflow-hidden">
+            <Card className="premium-card bg-white/90 dark:bg-[#0F1726]/90 overflow-hidden">
               <CardHeader className="bg-gradient-to-r from-primary/10 to-transparent border-b border-primary/10 pb-5">
                 <CardTitle className="flex items-center gap-2 text-primary text-xl">
                   <div className="bg-primary/20 p-2 rounded-lg"><Zap className="h-5 w-5 text-primary" /></div>
@@ -323,7 +323,7 @@ export const AccessibilityAudit = () => {
 
 const ToggleRow = ({ id, label, checked, onChange }: { id: string, label: string, checked: boolean, onChange: () => void }) => (
   <motion.div variants={{ hidden: { opacity: 0, y: 10 }, visible: { opacity: 1, y: 0 } }}>
-    <div className={`flex items-center justify-between p-5 rounded-xl border transition-all duration-300 ${checked ? 'bg-primary/5 border-primary/30 shadow-sm' : 'bg-white dark:bg-slate-900 border-border/50 hover:border-border hover:shadow-sm'}`}>
+    <div className={`flex items-center justify-between p-5 rounded-xl border transition-all duration-300 ${checked ? 'bg-primary/5 border-primary/30 shadow-sm' : 'bg-white dark:bg-[#0F1726] border-border/50 dark:border-white/[0.08] hover:border-border hover:shadow-sm'}`}>
       <Label htmlFor={id} className={`text-lg cursor-pointer flex-1 font-medium transition-colors ${checked ? 'text-foreground' : 'text-muted-foreground'}`}>{label}</Label>
       <Switch id={id} checked={checked} onCheckedChange={onChange} className="data-[state=checked]:bg-primary" />
     </div>

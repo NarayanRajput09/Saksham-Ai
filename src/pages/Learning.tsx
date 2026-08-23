@@ -132,22 +132,22 @@ export const Learning = () => {
           <div className="relative z-10 grid md:grid-cols-2 gap-8 items-center">
             <div>
               <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-4">
-                👋 Welcome back, <span className="text-emerald-600">Rahul!</span>
+                👋 Welcome back, <span className="text-emerald-600 dark:text-emerald-400">Rahul!</span>
               </h1>
               <div className="text-xl text-muted-foreground mb-6 space-y-2">
                 <p>You are <strong className="text-foreground">65% ready</strong> to become an <strong>Accessibility Tester</strong>.</p>
                 <p>Complete 2 more modules and one mock interview to unlock new opportunities.</p>
               </div>
               <div className="flex flex-wrap gap-2 mb-6">
-                <Badge variant="secondary" className="bg-indigo-500/15 text-indigo-600 hover:bg-indigo-500/25 border-none px-3 py-1">Hindi Learning</Badge>
+                <Badge variant="secondary" className="bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 hover:bg-indigo-500/25 border-none px-3 py-1">Hindi Learning</Badge>
                 <Badge variant="secondary" className="bg-primary/15 text-primary hover:bg-primary/25 border-none px-3 py-1"><Mic className="w-3 h-3 mr-1" /> Voice Support Enabled</Badge>
-                <Badge variant="secondary" className="bg-emerald-500/15 text-emerald-600 hover:bg-emerald-500/25 border-none px-3 py-1"><Ear className="w-3 h-3 mr-1" /> Screen Reader Mode</Badge>
-                <Badge variant="secondary" className="bg-amber-500/15 text-amber-600 hover:bg-amber-500/25 border-none px-3 py-1"><Flame className="w-3 h-3 mr-1" /> 12-Day Streak</Badge>
+                <Badge variant="secondary" className="bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 hover:bg-emerald-500/25 border-none px-3 py-1"><Ear className="w-3 h-3 mr-1" /> Screen Reader Mode</Badge>
+                <Badge variant="secondary" className="bg-amber-500/15 text-amber-600 dark:text-amber-400 hover:bg-amber-500/25 border-none px-3 py-1"><Flame className="w-3 h-3 mr-1" /> 12-Day Streak</Badge>
               </div>
             </div>
             
             <div className="grid grid-cols-2 gap-4">
-              <Card className="bg-white/60 dark:bg-slate-900/60 backdrop-blur-md border-emerald-500/20 shadow-lg">
+              <Card className="bg-white/60 dark:bg-[#0F1726]/80 backdrop-blur-md border-emerald-500/20 shadow-lg">
                 <CardContent className="p-6">
                   <div className="flex justify-between items-start mb-2">
                     <div className="p-2 bg-emerald-500/10 rounded-lg"><Target className="w-5 h-5 text-emerald-500" /></div>
@@ -158,7 +158,7 @@ export const Learning = () => {
                 </CardContent>
               </Card>
               
-              <Card className="bg-white/60 dark:bg-slate-900/60 backdrop-blur-md border-teal-500/20 shadow-lg">
+              <Card className="bg-white/60 dark:bg-[#0F1726]/80 backdrop-blur-md border-teal-500/20 shadow-lg">
                 <CardContent className="p-6">
                   <div className="flex justify-between items-start mb-2">
                     <div className="p-2 bg-teal-500/10 rounded-lg"><Calendar className="w-5 h-5 text-teal-500" /></div>
@@ -212,9 +212,9 @@ export const Learning = () => {
                     </ul>
                   </div>
                   <div className="flex flex-wrap gap-2 pt-2">
-                    <Badge variant="outline" className="cursor-pointer hover:bg-emerald-50 text-xs py-1.5"><Sparkles className="w-3 h-3 mr-1" /> What should I learn next?</Badge>
-                    <Badge variant="outline" className="cursor-pointer hover:bg-emerald-50 text-xs py-1.5"><Briefcase className="w-3 h-3 mr-1" /> Show job-ready skills</Badge>
-                    <Badge variant="outline" className="cursor-pointer hover:bg-emerald-50 text-xs py-1.5"><Target className="w-3 h-3 mr-1" /> Find my weaknesses</Badge>
+                    <Badge variant="outline" className="cursor-pointer hover:bg-emerald-500/10 dark:hover:bg-emerald-500/20 text-xs py-1.5"><Sparkles className="w-3 h-3 mr-1" /> What should I learn next?</Badge>
+                    <Badge variant="outline" className="cursor-pointer hover:bg-emerald-500/10 dark:hover:bg-emerald-500/20 text-xs py-1.5"><Briefcase className="w-3 h-3 mr-1" /> Show job-ready skills</Badge>
+                    <Badge variant="outline" className="cursor-pointer hover:bg-emerald-500/10 dark:hover:bg-emerald-500/20 text-xs py-1.5"><Target className="w-3 h-3 mr-1" /> Find my weaknesses</Badge>
                   </div>
                 </div>
                 <div className="flex flex-col gap-3">
@@ -254,27 +254,27 @@ export const Learning = () => {
                 <div className="space-y-6 relative before:absolute before:inset-0 before:ml-[15px] before:w-0.5 before:-translate-x-px before:bg-gradient-to-b before:from-emerald-500 before:via-emerald-500/50 before:to-muted md:before:mx-auto md:before:translate-x-0">
                   
                   <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-                    <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white dark:border-slate-950 bg-emerald-500 text-white shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
+                    <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white dark:border-[#070B14] bg-emerald-500 text-white shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
                       <CheckCircle2 className="w-4 h-4" />
                     </div>
                     <div className="w-[calc(100%-3rem)] md:w-[calc(50%-2rem)] p-4 rounded-xl border bg-emerald-500/5 shadow-sm">
-                      <h4 className="font-bold text-emerald-600">Excel Basics Completed</h4>
+                      <h4 className="font-bold text-emerald-600 dark:text-emerald-400">Excel Basics Completed</h4>
                       <p className="text-sm text-muted-foreground">+50 XP • 45 mins</p>
                     </div>
                   </div>
 
                   <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-                    <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white dark:border-slate-950 bg-emerald-500 text-white shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
+                    <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white dark:border-[#070B14] bg-emerald-500 text-white shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
                       <CheckCircle2 className="w-4 h-4" />
                     </div>
                     <div className="w-[calc(100%-3rem)] md:w-[calc(50%-2rem)] p-4 rounded-xl border bg-emerald-500/5 shadow-sm">
-                      <h4 className="font-bold text-emerald-600">Intro to Accessibility</h4>
+                      <h4 className="font-bold text-emerald-600 dark:text-emerald-400">Intro to Accessibility</h4>
                       <p className="text-sm text-muted-foreground">+100 XP • 1 hour</p>
                     </div>
                   </div>
 
                   <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
-                    <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white dark:border-slate-950 bg-muted-foreground/30 text-background shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
+                    <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white dark:border-[#070B14] bg-muted-foreground/30 text-background shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
                       <span className="w-2 h-2 rounded-full bg-white"></span>
                     </div>
                     <div className="w-[calc(100%-3rem)] md:w-[calc(50%-2rem)] p-4 rounded-xl border bg-background hover:border-emerald-500/50 transition-colors cursor-pointer group-hover:shadow-md">
@@ -284,7 +284,7 @@ export const Learning = () => {
                   </div>
 
                   <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
-                    <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white dark:border-slate-950 bg-muted-foreground/30 text-background shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
+                    <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white dark:border-[#070B14] bg-muted-foreground/30 text-background shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
                       <Lock className="w-3 h-3" />
                     </div>
                     <div className="w-[calc(100%-3rem)] md:w-[calc(50%-2rem)] p-4 rounded-xl border border-dashed bg-muted/20 opacity-70">
@@ -642,7 +642,7 @@ export const Learning = () => {
                   <Badge className="absolute top-3 right-3 z-30 capitalize" variant={course.difficulty === 'beginner' ? 'secondary' : 'default'}>{course.difficulty}</Badge>
                 </div>
                 
-                <CardContent className="pt-6 flex-1 flex flex-col z-20 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md">
+                <CardContent className="pt-6 flex-1 flex flex-col z-20 bg-white/80 dark:bg-[#0F1726]/90 backdrop-blur-md">
                   <div className="flex justify-between items-start mb-3">
                     <h3 className="font-bold text-xl leading-tight group-hover:text-primary transition-colors">{course.title}</h3>
                     {course.progress === 100 && (

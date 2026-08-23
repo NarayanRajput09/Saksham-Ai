@@ -43,7 +43,7 @@ export const Home = () => {
   ];
 
   return (
-    <div className="flex flex-col min-h-screen bg-slate-50/50 dark:bg-slate-950">
+    <div className="flex flex-col min-h-screen bg-slate-50/50 dark:bg-[#070B14]">
       {/* V2 Hero Section: 2-Column Split */}
       <section className="relative overflow-hidden px-4 py-16 md:py-24 bg-background border-b border-border">
         

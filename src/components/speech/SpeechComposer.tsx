@@ -59,7 +59,7 @@ export const SpeechComposer = () => {
   };
 
   return (
-    <div className="bg-white dark:bg-slate-900 border rounded-xl shadow-lg flex flex-col h-full max-h-[600px] overflow-hidden">
+    <div className="bg-white dark:bg-[#0F1726] border border-border/50 dark:border-white/[0.08] rounded-xl shadow-lg flex flex-col h-full max-h-[600px] overflow-hidden">
       <div className="bg-primary/5 p-4 border-b flex justify-between items-center">
         <h3 className="font-bold flex items-center gap-2">
           <MessageSquare className="w-5 h-5 text-primary" />

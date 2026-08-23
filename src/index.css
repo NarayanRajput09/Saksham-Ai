@@ -108,21 +108,21 @@
   }
 
   .dark {
-    --background: 222.2 47.4% 11.2%; /* #0F172A */
+    --background: 222 50% 5.5%; /* #070B14 */
     --foreground: 210 40% 98%; /* #F8FAFC */
-    --card: 215 32% 17%; /* #1E293B */
+    --card: 222 43% 10.5%; /* #0F1726 */
     --card-foreground: 214.3 31.8% 91.4%; /* #CBD5E1 */
-    --popover: 215 32% 17%;
+    --popover: 222 43% 10.5%;
     --popover-foreground: 210 40% 98%;
     
     --primary: 221.2 83.2% 53.3%; /* #3B82F6 */
     --primary-foreground: 210 40% 98%;
     
-    --secondary: 217.2 32.6% 17.5%; /* #111827 */
+    --secondary: 222 35% 15%; /* #111A2B */
     --secondary-foreground: 210 40% 98%;
     
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215.4 16.3% 46.9%; /* #94A3B8 */
+    --muted: 222 30% 16%;
+    --muted-foreground: 215.4 20% 65%; /* #A7B0C0 */
     
     --accent: 199 89% 48%;
     --accent-foreground: 210 40% 98%;
@@ -130,8 +130,8 @@
     --destructive: 25 95% 53%;
     --destructive-foreground: 210 40% 98%;
     
-    --border: 215 32% 25%;
-    --input: 215 32% 25%;
+    --border: 222 25% 18%; /* rgba(255,255,255,0.08) */
+    --input: 222 25% 18%;
     --ring: 221 83% 53%;
   }
 
@@ -142,10 +142,14 @@
     @apply bg-background text-foreground;
   }
   html.dark body {
-    background: #0F172A;
+    background-color: #070B14;
+    color: #F8FAFC;
   }
   html:not(.dark) body {
     background: linear-gradient(135deg, #f8fafc, #eff6ff, #f0f9ff);
+  }
+  html, body, #root {
+    min-height: 100%;
   }
   html {
     @apply font-sans;
@@ -169,7 +173,8 @@
   }
 
   .dark .v2-card {
-    @apply bg-slate-900 border-white/10;
+    background-color: #0F1726;
+    border-color: rgba(255, 255, 255, 0.08);
   }
   
   .bg-dashboard-gradient {
@@ -187,24 +192,24 @@
   }
 
   .dark .premium-card {
-    background: rgba(30, 41, 59, 0.85); /* #1E293B */
+    background: rgba(15, 23, 38, 0.85); /* #0F1726 */
     backdrop-filter: blur(16px);
     border: 1px solid rgba(255, 255, 255, 0.08);
-    box-shadow: 0 4px 24px rgba(0,0,0,0.2);
+    box-shadow: 0 4px 24px rgba(0,0,0,0.4);
   }
 
   .dark .premium-card:hover {
-    background: #243044;
-    border-color: rgba(59, 130, 246, 0.25);
+    background: rgba(22, 32, 51, 0.95);
+    border-color: rgba(59, 130, 246, 0.3);
   }
   
   .dark .bg-hero-gradient {
-    background: #0F172A; /* Fallback */
-    background: radial-gradient(circle at top center, #1E293B, #0F172A 70%);
+    background: #070B14;
+    background: radial-gradient(circle at top center, #111A2B 0%, #070B14 80%);
   }
   
   .dark .bg-dashboard-gradient {
-    background: #0F172A;
+    background: #070B14;
   }
 
   /* Button Overrides */
@@ -231,6 +236,31 @@
     box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
     transform: scale(1.02);
   }
+}
+
+/* Custom Scrollbars in Dark Mode */
+html.dark ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+html.dark ::-webkit-scrollbar-track {
+  background: #070B14;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: #162033;
+  border-radius: 4px;
+}
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #2563EB;
+}
+
+/* Recharts Dark Tooltip Global Fix */
+html.dark .recharts-default-tooltip {
+  background-color: #0F1726 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  color: #F8FAFC !important;
+  border-radius: 8px !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5) !important;
 }
 
 /* Simplify Mode — hides decorative elements, standardizes typography */

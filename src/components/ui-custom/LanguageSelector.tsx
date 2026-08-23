@@ -44,7 +44,7 @@ export const LanguageSelector = () => {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 10, scale: 0.95 }}
               transition={prefs.reducedMotion ? { duration: 0 } : { duration: 0.15 }}
-              className="absolute right-0 mt-2 w-48 bg-white dark:bg-slate-900 rounded-lg shadow-xl border z-50 overflow-hidden"
+              className="absolute right-0 mt-2 w-48 bg-white dark:bg-[#0F1726] border border-border/50 dark:border-white/[0.08] rounded-lg shadow-xl z-50 overflow-hidden"
             >
               <div className="py-1">
                 {LANGUAGES.map((lang) => (
