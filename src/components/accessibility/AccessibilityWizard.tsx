@@ -1,42 +1,44 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { useAccessibility } from '@/context/AccessibilityContext';
-import type { AccessibilityProfile } from '@/accessibility/AccessibilitySettings';
+import { Eye, Ear, Brain, Type, Sun, Volume2, ArrowRight, Check } from 'lucide-react';
+import { useAccessibility, AccessibilityProfile } from '@/context/AccessibilityContext';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import { CheckCircle2, Eye, Ear, Activity, Brain, Speech, ArrowRight } from 'lucide-react';
+import { Logo } from '@/components/ui-custom/Logo';
 
-const OPTIONS = [
-  { id: 'visual', label: 'Blind / Low vision', icon: Eye },
-  { id: 'hearing', label: 'Deaf / Hard of hearing', icon: Ear },
-  { id: 'speech', label: 'Speech impairment', icon: Speech },
-  { id: 'mobility', label: 'Mobility impairment', icon: Activity },
-  { id: 'dyslexia', label: 'Dyslexia', icon: Brain },
-  { id: 'autism', label: 'Autism spectrum', icon: Brain },
-  { id: 'cognitive', label: 'Cognitive disability', icon: Brain },
-  { id: 'multiple', label: 'Multiple disabilities', icon: CheckCircle2 },
+interface OptionItem {
+  id: string;
+  title: string;
+  desc: string;
+  icon: any;
+}
+
+const OPTIONS: OptionItem[] = [
+  { id: 'visual', title: 'Low Vision / Blind', desc: 'Screen reader, high contrast, and large text optimizations', icon: Eye },
+  { id: 'hearing', title: 'Deaf / Hard of Hearing', desc: 'Real-time captions, sign language support, visual alerts', icon: Ear },
+  { id: 'dyslexia', title: 'Dyslexia', desc: 'Dyslexia-friendly fonts, reading rulers, text-to-speech', icon: Type },
+  { id: 'cognitive', title: 'Cognitive / ADHD', desc: 'Simplified layout, focus mode, distraction-free views', icon: Brain },
+  { id: 'autism', title: 'Autism / Sensory', desc: 'Low stimulation colors, calm mode, predictable navigation', icon: Sun },
+  { id: 'speech', title: 'Speech Disability', desc: 'Communication boards, AAC voice composer tools', icon: Volume2 },
 ];
 
-export const AccessibilityWizard = () => {
-  const { isWizardCompleted, completeWizard, updateProfile } = useAccessibility();
-  const [selected, setSelected] = useState<Partial<AccessibilityProfile>>({});
+export const AccessibilityWizard: React.FC = () => {
+  const { prefs, updateProfile, completeWizard, isWizardCompleted } = useAccessibility();
+  const [selected, setSelected] = useState<Partial<AccessibilityProfile>>(prefs.profile || {});
 
-  const toggleOption = (id: keyof AccessibilityProfile) => {
-    setSelected(prev => ({
-      ...prev,
-      [id]: !prev[id]
-    }));
+  if (isWizardCompleted) return null;
+
+  const toggleOption = (key: keyof AccessibilityProfile) => {
+    setSelected(prev => ({ ...prev, [key]: !prev[key] }));
   };
 
-  const handleComplete = () => {
+  const handleApply = () => {
     updateProfile(selected);
     completeWizard();
   };
 
-  if (isWizardCompleted) return null;
-
   return (
-    <div className="fixed inset-0 z-[200] flex items-center justify-center p-4 bg-background/95 backdrop-blur-md">
+    <div className="fixed inset-0 z-50 bg-background/80 backdrop-blur-md flex items-center justify-center p-4">
       <motion.div
         initial={{ opacity: 0, scale: 0.9, y: 20 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -46,8 +48,11 @@ export const AccessibilityWizard = () => {
         aria-labelledby="wizard-title"
       >
         <div className="bg-primary/5 border-b p-8 text-center">
+          <div className="flex justify-center mb-3">
+            <Logo size="md" />
+          </div>
           <h1 id="wizard-title" className="text-3xl font-extrabold text-foreground mb-4">
-            How can Saksham AI assist you?
+            How can Saksham Sathi assist you?
           </h1>
           <p className="text-lg text-muted-foreground max-w-xl mx-auto">
             Select the options that apply to you. We'll automatically adjust the interface to provide the best possible experience.
@@ -68,7 +73,7 @@ export const AccessibilityWizard = () => {
                     <div className={`p-2 rounded-full ${isSelected ? 'bg-primary text-white' : 'bg-muted text-muted-foreground'}`}>
                       <opt.icon className="w-5 h-5" />
                     </div>
-                    <span className="font-semibold text-sm md:text-base">{opt.label}</span>
+                    <span className="font-semibold text-sm md:text-base">{opt.title}</span>
                   </CardContent>
                 </Card>
               );
@@ -76,10 +81,10 @@ export const AccessibilityWizard = () => {
           </div>
 
           <div className="flex justify-between items-center pt-4 border-t">
-            <Button variant="ghost" onClick={handleComplete} className="text-muted-foreground hover:text-foreground">
+            <Button variant="ghost" onClick={handleApply} className="text-muted-foreground hover:text-foreground">
               Skip for now
             </Button>
-            <Button size="lg" onClick={handleComplete} disabled={Object.values(selected).every(v => !v)} className="shadow-lg shadow-primary/20 hover:shadow-primary/40 min-w-[140px]">
+            <Button size="lg" onClick={handleApply} disabled={Object.values(selected).every(v => !v)} className="shadow-lg shadow-primary/20 hover:shadow-primary/40 min-w-[140px]">
               Continue <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
           </div>
