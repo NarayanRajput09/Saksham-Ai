@@ -64,7 +64,7 @@ export const Dashboard = () => {
           </div>
           
           <div className="grid grid-cols-2 gap-4">
-            <Card className="bg-white/50 dark:bg-slate-900/50 backdrop-blur-md border-primary/20 shadow-lg">
+            <Card className="bg-white/50 dark:bg-[#0F1726]/80 backdrop-blur-md border-primary/20 shadow-lg">
               <CardContent className="p-6">
                 <div className="flex justify-between items-start mb-2">
                   <div className="p-2 bg-primary/10 rounded-lg"><Activity className="w-5 h-5 text-primary" /></div>
@@ -75,7 +75,7 @@ export const Dashboard = () => {
               </CardContent>
             </Card>
             
-            <Card className="bg-white/50 dark:bg-slate-900/50 backdrop-blur-md border-indigo-500/20 shadow-lg">
+            <Card className="bg-white/50 dark:bg-[#0F1726]/80 backdrop-blur-md border-indigo-500/20 shadow-lg">
               <CardContent className="p-6">
                 <div className="flex justify-between items-start mb-2">
                   <div className="p-2 bg-indigo-500/10 rounded-lg"><Sparkles className="w-5 h-5 text-indigo-500" /></div>

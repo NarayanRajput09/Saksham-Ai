@@ -80,7 +80,7 @@ export const Events = () => {
           <Card key={i} className="premium-card overflow-hidden flex flex-col">
             <div className="h-48 overflow-hidden relative">
               <img src={event.image} alt={event.title} className="w-full h-full object-cover transition-transform hover:scale-105" />
-              <Badge className="absolute top-3 right-3 bg-white/90 text-black shadow-md backdrop-blur-md border-0">
+              <Badge className="absolute top-3 right-3 bg-white/90 text-black dark:bg-[#0F1726]/90 dark:text-white shadow-md backdrop-blur-md border-0">
                 {event.mode}
               </Badge>
             </div>

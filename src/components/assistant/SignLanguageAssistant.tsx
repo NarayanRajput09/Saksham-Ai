@@ -17,7 +17,7 @@ export const SignLanguageAssistant = () => {
           initial={{ opacity: 0, x: 50, scale: 0.9 }}
           animate={{ opacity: 1, x: 0, scale: 1 }}
           exit={{ opacity: 0, x: 50, scale: 0.9 }}
-          className="fixed bottom-6 left-6 z-40 w-64 h-80 bg-slate-900 border-2 border-primary rounded-xl shadow-2xl overflow-hidden flex flex-col"
+          className="fixed bottom-6 left-6 z-40 w-64 h-80 bg-[#0F1726] border-2 border-primary rounded-xl shadow-2xl overflow-hidden flex flex-col"
         >
           <div className="bg-primary/20 p-2 flex justify-between items-center border-b border-primary/20">
             <span className="text-xs font-bold text-primary flex items-center gap-1">

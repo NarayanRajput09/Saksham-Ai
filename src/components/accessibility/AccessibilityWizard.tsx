@@ -40,7 +40,7 @@ export const AccessibilityWizard = () => {
       <motion.div
         initial={{ opacity: 0, scale: 0.9, y: 20 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
-        className="w-full max-w-3xl bg-white dark:bg-slate-950 border border-primary/20 rounded-2xl shadow-2xl overflow-hidden"
+        className="w-full max-w-3xl bg-white dark:bg-[#0F1726] border border-primary/20 rounded-2xl shadow-2xl overflow-hidden"
         role="dialog"
         aria-modal="true"
         aria-labelledby="wizard-title"

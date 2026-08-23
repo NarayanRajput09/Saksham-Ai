@@ -123,7 +123,7 @@ export const Employer = () => {
             </div>
             
             <div className="grid grid-cols-2 gap-4">
-              <Card className="bg-white/60 dark:bg-slate-900/60 backdrop-blur-md border-indigo-500/20 shadow-lg">
+              <Card className="bg-white/60 dark:bg-[#0F1726]/80 backdrop-blur-md border-indigo-500/20 shadow-lg">
                 <CardContent className="p-6 flex flex-col justify-between h-full">
                   <div className="flex justify-between items-start mb-2">
                     <div className="p-2 bg-indigo-500/10 rounded-lg"><Users className="w-5 h-5 text-indigo-500" /></div>
@@ -137,14 +137,14 @@ export const Employer = () => {
                 </CardContent>
               </Card>
               
-              <Card className="bg-white/60 dark:bg-slate-900/60 backdrop-blur-md border-purple-500/20 shadow-lg">
+              <Card className="bg-white/60 dark:bg-[#0F1726]/80 backdrop-blur-md border-purple-500/20 shadow-lg">
                 <CardContent className="p-6 flex flex-col justify-between h-full">
                   <div className="flex justify-between items-start mb-2">
                     <div className="p-2 bg-purple-500/10 rounded-lg"><Calendar className="w-5 h-5 text-purple-500" /></div>
                   </div>
                   <div>
                     <h3 className="font-semibold text-sm text-muted-foreground">Next Interview</h3>
-                    <div className="text-xl font-bold mt-1 text-purple-600">Tomorrow, 10 AM</div>
+                    <div className="text-xl font-bold mt-1 text-purple-600 dark:text-purple-400">Tomorrow, 10 AM</div>
                     <p className="text-xs text-muted-foreground mt-2">Rahul (Frontend Dev)</p>
                   </div>
                 </CardContent>
@@ -161,19 +161,19 @@ export const Employer = () => {
 
         {/* Quick Actions Row */}
         <motion.div variants={itemVariants} className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          <Button variant="outline" className="h-16 flex flex-col items-center justify-center gap-1 bg-white dark:bg-slate-900 border-border/50 hover:bg-indigo-50 dark:hover:bg-indigo-900/20 hover:text-indigo-600 hover:border-indigo-200">
+          <Button variant="outline" className="h-16 flex flex-col items-center justify-center gap-1 bg-white dark:bg-[#0F1726] border-border/50 hover:bg-indigo-50 dark:hover:bg-indigo-900/20 hover:text-indigo-600 hover:border-indigo-200">
             <Plus className="w-5 h-5" />
             <span className="text-xs">Post Job</span>
           </Button>
-          <Button variant="outline" className="h-16 flex flex-col items-center justify-center gap-1 bg-white dark:bg-slate-900 border-border/50 hover:bg-indigo-50 dark:hover:bg-indigo-900/20 hover:text-indigo-600 hover:border-indigo-200">
+          <Button variant="outline" className="h-16 flex flex-col items-center justify-center gap-1 bg-white dark:bg-[#0F1726] border-border/50 hover:bg-indigo-50 dark:hover:bg-indigo-900/20 hover:text-indigo-600 hover:border-indigo-200">
             <Users className="w-5 h-5" />
             <span className="text-xs">Invite Candidate</span>
           </Button>
-          <Button variant="outline" className="h-16 flex flex-col items-center justify-center gap-1 bg-white dark:bg-slate-900 border-border/50 hover:bg-indigo-50 dark:hover:bg-indigo-900/20 hover:text-indigo-600 hover:border-indigo-200">
+          <Button variant="outline" className="h-16 flex flex-col items-center justify-center gap-1 bg-white dark:bg-[#0F1726] border-border/50 hover:bg-indigo-50 dark:hover:bg-indigo-900/20 hover:text-indigo-600 hover:border-indigo-200">
             <Calendar className="w-5 h-5" />
             <span className="text-xs">Schedule Event</span>
           </Button>
-          <Button onClick={() => setShowAuditModal(true)} variant="outline" className="h-16 flex flex-col items-center justify-center gap-1 bg-white dark:bg-slate-900 border-border/50 hover:bg-indigo-50 dark:hover:bg-indigo-900/20 hover:text-indigo-600 hover:border-indigo-200">
+          <Button onClick={() => setShowAuditModal(true)} variant="outline" className="h-16 flex flex-col items-center justify-center gap-1 bg-white dark:bg-[#0F1726] border-border/50 hover:bg-indigo-50 dark:hover:bg-indigo-900/20 hover:text-indigo-600 hover:border-indigo-200">
             <FileCheck className="w-5 h-5" />
             <span className="text-xs">Run Audit</span>
           </Button>
@@ -607,19 +607,19 @@ export const Employer = () => {
             </CardHeader>
             <CardContent>
               <div className="grid md:grid-cols-3 gap-6">
-                <div className="p-4 border rounded-xl bg-white/50 dark:bg-slate-900/50 hover:shadow-md transition-all cursor-pointer">
+                <div className="p-4 border rounded-xl bg-white/50 dark:bg-[#0F1726]/80 border-border/50 dark:border-white/[0.08] hover:shadow-md transition-all cursor-pointer">
                   <Badge className="mb-2 bg-indigo-500">Upcoming Webinar</Badge>
                   <h4 className="font-bold mb-1">Building Accessible Digital Workspaces</h4>
                   <p className="text-xs text-muted-foreground mb-3">Oct 24 • Hosted by Microsoft Accessibility Team</p>
                   <Button size="sm" variant="secondary" className="w-full">Register</Button>
                 </div>
-                <div className="p-4 border rounded-xl bg-white/50 dark:bg-slate-900/50 hover:shadow-md transition-all cursor-pointer">
+                <div className="p-4 border rounded-xl bg-white/50 dark:bg-[#0F1726]/80 border-border/50 dark:border-white/[0.08] hover:shadow-md transition-all cursor-pointer">
                   <Badge className="mb-2 bg-emerald-500">Success Story</Badge>
                   <h4 className="font-bold mb-1">How TCS Hired 500 PwD Candidates</h4>
                   <p className="text-xs text-muted-foreground mb-3">Learn about their inclusive hiring pipeline.</p>
                   <Button size="sm" variant="secondary" className="w-full">Read Case Study</Button>
                 </div>
-                <div className="p-4 border rounded-xl bg-white/50 dark:bg-slate-900/50 hover:shadow-md transition-all cursor-pointer">
+                <div className="p-4 border rounded-xl bg-white/50 dark:bg-[#0F1726]/80 border-border/50 dark:border-white/[0.08] hover:shadow-md transition-all cursor-pointer">
                   <Badge className="mb-2 bg-amber-500">Industry Benchmark</Badge>
                   <h4 className="font-bold mb-1">2026 Inclusive Hiring Report</h4>
                   <p className="text-xs text-muted-foreground mb-3">See how you compare to industry standards.</p>

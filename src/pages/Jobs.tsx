@@ -146,13 +146,13 @@ export const Jobs = () => {
             <div className="bg-muted/30 border border-border/50 rounded-2xl p-4 mb-8">
               <div className="flex flex-wrap gap-3 items-center justify-between">
                 <div className="flex flex-wrap gap-3">
-                  <Button variant="outline" className="rounded-full bg-white dark:bg-slate-900 border-border/50 text-muted-foreground hover:text-foreground shadow-sm">
+                  <Button variant="outline" className="rounded-full bg-white dark:bg-[#0F1726] border-border/50 text-muted-foreground hover:text-foreground shadow-sm">
                     Work Mode: Any <ChevronDown className="w-4 h-4 ml-2 opacity-50" />
                   </Button>
-                  <Button variant="outline" className="rounded-full bg-white dark:bg-slate-900 border-border/50 text-muted-foreground hover:text-foreground shadow-sm">
+                  <Button variant="outline" className="rounded-full bg-white dark:bg-[#0F1726] border-border/50 text-muted-foreground hover:text-foreground shadow-sm">
                     Accessibility Needs <ChevronDown className="w-4 h-4 ml-2 opacity-50" />
                   </Button>
-                  <Button variant="outline" className="rounded-full bg-white dark:bg-slate-900 border-border/50 text-muted-foreground hover:text-foreground shadow-sm">
+                  <Button variant="outline" className="rounded-full bg-white dark:bg-[#0F1726] border-border/50 text-muted-foreground hover:text-foreground shadow-sm">
                     Salary Range <ChevronDown className="w-4 h-4 ml-2 opacity-50" />
                   </Button>
                 </div>
@@ -208,7 +208,7 @@ export const Jobs = () => {
                             </div>
                           </div>
 
-                          <div className="flex flex-wrap gap-4 text-sm mb-6 bg-slate-50 dark:bg-slate-800/50 p-3 rounded-xl border border-border/50">
+                          <div className="flex flex-wrap gap-4 text-sm mb-6 bg-muted/50 dark:bg-[#111A2B] p-3 rounded-xl border border-border/50">
                             <div className="flex items-center gap-1.5"><MapPin className="h-4 w-4 text-indigo-500" /> {job.location}</div>
                             <div className="flex items-center gap-1.5"><Briefcase className="h-4 w-4 text-emerald-500" /> {job.workMode}</div>
                             <div className="font-semibold text-foreground bg-primary/10 px-2 py-0.5 rounded text-primary">{job.salary}</div>

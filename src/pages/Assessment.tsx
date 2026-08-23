@@ -177,7 +177,7 @@ export const Assessment = () => {
                 Your communication and analytical skills make customer support and accessibility testing highly suitable. You show a strong aptitude for problem-solving, though some upskilling in specific software tools is recommended.
               </p>
               <div className="mt-6 p-5 bg-gradient-to-r from-primary/10 to-indigo-500/10 rounded-2xl flex items-center gap-4 border border-primary/20">
-                <div className="bg-white dark:bg-slate-800 p-3 rounded-full shadow-sm">
+                <div className="bg-white dark:bg-[#162033] p-3 rounded-full shadow-sm">
                   <Activity className="h-6 w-6 text-primary" />
                 </div>
                 <div>
@@ -209,7 +209,7 @@ export const Assessment = () => {
           <h1 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-indigo-600">Skill Assessment</h1>
           <p className="text-muted-foreground font-medium">{question.section}</p>
         </div>
-        <div className="flex items-center gap-2 bg-white dark:bg-slate-900 border shadow-sm px-4 py-2 rounded-full font-mono text-lg font-medium">
+        <div className="flex items-center gap-2 bg-white dark:bg-[#0F1726] border border-border/50 dark:border-white/[0.08] shadow-sm px-4 py-2 rounded-full font-mono text-lg font-medium">
           <Timer className="h-5 w-5 text-primary" />
           <span className={timeLeft < 60 ? 'text-destructive font-bold' : 'text-foreground'}>{formatTime(timeLeft)}</span>
         </div>
@@ -254,7 +254,7 @@ export const Assessment = () => {
                       className={`w-full justify-start text-left h-auto py-4 px-6 text-lg whitespace-normal rounded-xl transition-all ${
                         selected 
                           ? 'border-primary bg-primary text-primary-foreground shadow-md shadow-primary/20' 
-                          : 'hover:border-primary/40 hover:bg-primary/5 bg-white dark:bg-slate-900'
+                          : 'hover:border-primary/40 hover:bg-primary/5 bg-white dark:bg-[#0F1726] border-border/50 dark:border-white/[0.08]'
                       }`}
                       onClick={() => handleSelectOption(option)}
                     >

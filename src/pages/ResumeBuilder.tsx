@@ -94,22 +94,22 @@ export const ResumeBuilder = () => {
 
         {/* Preview Side */}
         <div className="lg:col-span-2">
-          <Card className="min-h-[800px] shadow-xl border-t-8 border-t-primary bg-white dark:bg-slate-900 rounded-lg overflow-hidden">
+          <Card className="min-h-[800px] shadow-xl border-t-8 border-t-primary bg-white dark:bg-[#0F1726] rounded-lg overflow-hidden border-border/50 dark:border-white/[0.08]">
             <CardContent className="p-8 md:p-12 space-y-8">
               {/* Mock Resume Rendering */}
               <div className="border-b pb-6 text-center">
-                <h1 className="text-3xl font-bold text-slate-900 dark:text-white mb-2">Rajesh Kumar</h1>
+                <h1 className="text-3xl font-bold text-foreground mb-2">Rajesh Kumar</h1>
                 <p className="text-lg text-primary font-medium">Frontend Developer</p>
-                <p className="text-sm text-slate-500 mt-2">rajesh@example.com • linkedin.com/in/rajeshk</p>
+                <p className="text-sm text-muted-foreground mt-2">rajesh@example.com • linkedin.com/in/rajeshk</p>
               </div>
 
               <div>
-                <h2 className="text-xl font-semibold text-slate-800 dark:text-slate-100 mb-3 flex items-center">
+                <h2 className="text-xl font-semibold text-foreground mb-3 flex items-center">
                   <Award className="w-5 h-5 mr-2 text-primary" /> Skills
                 </h2>
                 <div className="flex flex-wrap gap-2">
                   {['React', 'TypeScript', 'Accessibility (WCAG)', 'Tailwind CSS'].map(skill => (
-                    <span key={skill} className="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded text-sm">
+                    <span key={skill} className="px-3 py-1 bg-muted dark:bg-[#162033] text-foreground rounded text-sm border border-border/50 dark:border-white/[0.08]">
                       {skill}
                     </span>
                   ))}
@@ -117,16 +117,16 @@ export const ResumeBuilder = () => {
               </div>
 
               <div>
-                <h2 className="text-xl font-semibold text-slate-800 dark:text-slate-100 mb-3 flex items-center">
+                <h2 className="text-xl font-semibold text-foreground mb-3 flex items-center">
                   <Briefcase className="w-5 h-5 mr-2 text-primary" /> Experience
                 </h2>
                 <div className="mb-4">
                   <div className="flex justify-between items-baseline">
-                    <h3 className="font-bold text-slate-900 dark:text-white">Junior Developer</h3>
-                    <span className="text-sm text-slate-500">Jan 2024 - Present</span>
+                    <h3 className="font-bold text-foreground">Junior Developer</h3>
+                    <span className="text-sm text-muted-foreground">Jan 2024 - Present</span>
                   </div>
                   <p className="text-primary text-sm font-medium mb-2">TechCorp</p>
-                  <ul className="list-disc list-inside text-sm text-slate-600 dark:text-slate-400 space-y-1">
+                  <ul className="list-disc list-inside text-sm text-muted-foreground space-y-1">
                     <li>Implemented a11y features across 5 major products</li>
                     <li>Built responsive UI components using React and Tailwind</li>
                   </ul>
