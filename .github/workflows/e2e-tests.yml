@@ -1,0 +1,39 @@
+name: Playwright E2E Tests
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  e2e-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install Project Dependencies
+        run: |
+          npm ci
+          cd backend
+          npm ci
+          cd ..
+
+      - name: Install Playwright Browsers
+        run: npx playwright install chromium
+
+      - name: Run E2E Test Suite
+        run: npx playwright test
+        env:
+          BASE_URL: http://localhost:5173
+          DATABASE_URL: postgresql://test:test@localhost:5432/saksham_test
+          REDIS_URL: redis://localhost:6379
+          JWT_SECRET: test-secret-key-do-not-use-in-production
+          JWT_REFRESH_SECRET: test-refresh-secret-key-do-not-use-in-production
