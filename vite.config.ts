@@ -12,6 +12,10 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./apps/web/src"),
     },
   },
+  build: {
+    outDir: path.resolve(__dirname, "./dist"),
+    emptyOutDir: true,
+  },
   // @ts-expect-error test is injected by vitest
   test: {
     environment: 'jsdom',
