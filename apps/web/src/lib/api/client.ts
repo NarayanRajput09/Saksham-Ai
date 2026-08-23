@@ -1,4 +1,4 @@
-// Saksham AI API Client
+// Saksham Sathi API Client
 
 const getApiBaseUrl = (): string => {
   const envUrl = (import.meta as any).env?.VITE_API_BASE_URL;
