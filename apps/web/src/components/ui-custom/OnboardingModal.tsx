@@ -4,6 +4,7 @@ import { Briefcase, User, ArrowRight } from 'lucide-react';
 import { useAppContext } from '@/context/AppContext';
 import { Button } from '@/components/ui/button';
 import { useNavigate, useLocation } from 'react-router-dom';
+import { Logo } from '@/components/ui-custom/Logo';
 
 export const OnboardingModal = () => {
   const { workspaceMode, setWorkspaceMode } = useAppContext();
@@ -45,13 +46,16 @@ export const OnboardingModal = () => {
             initial={{ opacity: 0, scale: 0.95, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.95, y: 20 }}
-            className="relative w-full max-w-lg bg-card border rounded-2xl shadow-2xl p-6 md:p-8 overflow-hidden"
+            className="relative w-full max-w-lg bg-card dark:bg-[#0F1726] border border-border/50 dark:border-white/[0.08] rounded-2xl shadow-2xl p-6 md:p-8 overflow-hidden"
           >
             <div className="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-[60px] pointer-events-none" />
             <div className="absolute bottom-0 left-0 w-64 h-64 bg-indigo-500/5 rounded-full blur-[60px] pointer-events-none" />
             
             <div className="relative z-10 text-center mb-8">
-              <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-2">Welcome to Saksham AI</h2>
+              <div className="flex justify-center mb-4">
+                <Logo size="lg" />
+              </div>
+              <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-2">Welcome to Saksham Sathi</h2>
               <p className="text-muted-foreground">To personalize your experience, please select how you plan to use the platform.</p>
             </div>
 

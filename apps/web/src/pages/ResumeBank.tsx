@@ -75,7 +75,7 @@ export const ResumeBank = () => {
                   <div className="bg-primary/10 p-2 rounded-lg h-fit"><ShieldCheck className="w-4 h-4 text-primary" /></div>
                   <div>
                     <p className="font-medium text-sm">Verified Employers Only</p>
-                    <p className="text-xs text-muted-foreground">Only companies manually vetted by Saksham AI for their inclusive policies can view your data.</p>
+                    <p className="text-xs text-muted-foreground">Only companies manually vetted by Saksham Sathi for their inclusive policies can view your data.</p>
                   </div>
                 </div>
                 <div className="flex gap-3">

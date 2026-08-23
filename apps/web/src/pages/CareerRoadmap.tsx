@@ -12,7 +12,7 @@ const ROADMAP = [
   { month: 3, title: 'React Introduction', description: 'Components, state, props, and useEffect.', status: 'locked', icon: <PlayCircle className="w-5 h-5" /> },
   { month: 4, title: 'Portfolio Building', description: 'Build 3 accessible projects to showcase your skills.', status: 'locked', icon: <Map className="w-5 h-5" /> },
   { month: 5, title: 'Interview Preparation', description: 'Mock interviews, algorithms, and behavioral questions.', status: 'locked', icon: <PlayCircle className="w-5 h-5" /> },
-  { month: 6, title: 'Job Applications', description: 'Applying to accessible-friendly companies via Saksham AI.', status: 'locked', icon: <Flag className="w-5 h-5" /> },
+  { month: 6, title: 'Job Applications', description: 'Applying to accessible-friendly companies via Saksham Sathi.', status: 'locked', icon: <Flag className="w-5 h-5" /> },
 ];
 
 export const CareerRoadmap = () => {
