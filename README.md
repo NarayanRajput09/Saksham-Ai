@@ -1,10 +1,10 @@
-# Saksham AI ♿
+# Saksham Sathi ♿
 
-**Empowering every ability with AI.**
+**Saath Chalenge, Aage Badhenge — Empowering every ability with AI.**
 
-Saksham AI is a career platform built for people with disabilities in India — helping them build skills, discover accessible job opportunities, and connect with inclusive employers. It also gives employers the tools to audit their own accessibility and reach a wider, underserved talent pool.
+Saksham Sathi is a career platform built for people with disabilities in India — helping them build skills, discover accessible job opportunities, and connect with inclusive employers. It also gives employers the tools to audit their own accessibility and reach a wider, underserved talent pool.
 
-> "Saksham" (सक्षम) means "capable" in Hindi — the platform is built around the idea that the right accommodations and matching remove the barrier, not the ability.
+> "Saksham" (सक्षम) means "capable" and "Sathi" (साथी) means "companion" in Hindi — the platform is built around the idea that the right accommodations and matching remove the barrier, not the ability.
 
 ---
 
