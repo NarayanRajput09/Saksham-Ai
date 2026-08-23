@@ -1,13 +1,20 @@
 {
-  "name": "temp-app",
+  "name": "saksham-ai",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "workspaces": [
+    "apps/api"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "build:api": "npm --prefix apps/api run build",
+    "build:all": "npm run build && npm run build:api",
     "lint": "oxlint",
     "preview": "vite preview",
+    "dev:api": "npm --prefix apps/api run dev",
+    "test:api": "npm --prefix apps/api test",
     "test": "vitest run",
     "test:watch": "vitest"
   },

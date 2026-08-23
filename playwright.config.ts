@@ -32,7 +32,7 @@ export default defineConfig({
       timeout: 60000,
     },
     {
-      command: 'cd backend && npm run start',
+      command: 'cd apps/api && npm run start',
       port: 5000,
       reuseExistingServer: !process.env.CI,
       timeout: 60000,

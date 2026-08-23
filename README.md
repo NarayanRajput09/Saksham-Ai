@@ -85,15 +85,21 @@ npm run test:watch  # Run tests in watch mode
 ## 📁 Project Structure
 
 ```
-src/
-├── accessibility/     # Core a11y engine: TTS, speech recognition, focus manager, cognitive mode
-├── components/        # Reusable UI (shadcn primitives, layout, accessibility widgets)
-├── context/            # App-wide state: workspace mode, offline mode, overlays
-├── data/                # Mock data (jobs, mentors, employers, courses, assessments)
-├── i18n/                # Language context + translation files
-├── pages/               # Route-level pages (Jobs, Dashboard, Employer, Learning, etc.)
-└── App.tsx              # Route definitions and provider tree
+apps/
+├── web/                # React + Vite frontend
+│   ├── public/          # Static browser assets
+│   └── src/             # Pages, components, contexts, services, and styles
+├── api/                # Express + Prisma backend
+│   ├── prisma/          # Database schema and migrations
+│   └── src/             # Controllers, routes, middleware, services, and RAG code
+└── rag/                # RAG and voice-related applications
+e2e/                    # Playwright end-to-end tests
+scripts/                # Development and audit utilities
 ```
+
+The repository uses a lightweight monorepo layout. Frontend commands run from the
+root, while backend commands can be run with `npm run dev:api`, `npm run build:api`,
+or directly from `apps/api`.
 
 ---
 
