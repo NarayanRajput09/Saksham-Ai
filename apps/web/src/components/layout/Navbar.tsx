@@ -42,12 +42,12 @@ export const Navbar = () => {
       transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
       className={`sticky top-0 z-40 w-full transition-all duration-300 border-b ${
         scrolled 
-          ? 'bg-white/80 dark:bg-[#0F172A]/75 backdrop-blur-[20px] shadow-md border-border/50 dark:border-white/[0.06]' 
-          : 'bg-background/95 dark:bg-[#0F172A]/75 backdrop-blur-[20px] supports-[backdrop-filter]:bg-background/60 border-transparent shadow-none dark:border-white/[0.06]'
+          ? 'bg-white/80 dark:bg-[#070B14]/85 backdrop-blur-[20px] shadow-md border-border/50 dark:border-white/[0.08]' 
+          : 'bg-background/95 dark:bg-[#070B14]/85 backdrop-blur-[20px] supports-[backdrop-filter]:bg-background/60 border-transparent shadow-none dark:border-white/[0.08]'
       }`}
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-8">
-        <Link to="/" aria-label="Saksham AI Home" className="shrink-0 flex items-center">
+        <Link to="/" aria-label="Saksham Sathi Home" className="shrink-0 flex items-center">
           <Logo />
         </Link>
         

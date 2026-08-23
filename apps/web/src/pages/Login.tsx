@@ -8,10 +8,12 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription, CardFooter }
 import { useAppContext } from '@/context/AppContext';
 import { loginUser } from '@/lib/api/auth';
 import { toast } from 'sonner';
+import { Logo } from '@/components/ui-custom/Logo';
 
 export const Login = () => {
   const navigate = useNavigate();
   const { setWorkspaceMode, setCandidateProfile } = useAppContext();
+  
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -54,18 +56,16 @@ export const Login = () => {
 
   return (
     <div className="container mx-auto px-4 py-16 flex items-center justify-center min-h-[80vh]">
-      <Card className="w-full max-w-md border-none shadow-xl bg-white dark:bg-slate-900">
+      <Card className="w-full max-w-md shadow-xl bg-white dark:bg-[#0F1726] border border-border/50 dark:border-white/[0.08]">
         <CardHeader className="text-center pb-2">
           <div className="flex justify-center mb-4">
-            <div className="bg-primary/10 p-3 rounded-full">
-              <Bot className="h-10 w-10 text-primary" />
-            </div>
+            <Logo size="lg" />
           </div>
           <CardTitle className="text-3xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-primary to-indigo-600">
             Welcome Back
           </CardTitle>
           <CardDescription className="text-base mt-2">
-            Sign in to your Saksham AI career dashboard
+            Sign in to your Saksham Sathi career dashboard
           </CardDescription>
         </CardHeader>
         <CardContent className="pt-6">

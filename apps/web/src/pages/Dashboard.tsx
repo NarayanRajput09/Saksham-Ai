@@ -50,7 +50,7 @@ export const Dashboard = () => {
               Good Evening, <span className="text-primary">Rahul 👋</span>
             </h1>
             <p className="text-xl text-muted-foreground mb-6">
-              Welcome back to Saksham AI. You have <strong className="text-foreground">5 new opportunities</strong>, <strong className="text-foreground">2 upcoming events</strong>, and <strong className="text-foreground">1 learning milestone</strong> waiting for you.
+              Welcome back to Saksham Sathi. You have <strong className="text-foreground">5 new opportunities</strong>, <strong className="text-foreground">2 upcoming events</strong>, and <strong className="text-foreground">1 learning milestone</strong> waiting for you.
             </p>
             <div className="flex flex-wrap gap-2 mb-6">
               <Badge variant="secondary" className="bg-emerald-500/15 text-emerald-600 hover:bg-emerald-500/25 border-none px-3 py-1"><CheckCircle2 className="w-3 h-3 mr-1" /> Remote Work</Badge>

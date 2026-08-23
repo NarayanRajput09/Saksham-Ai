@@ -8,6 +8,7 @@ import { useAccessibility } from '@/context/AccessibilityContext';
 import { useAppContext } from '@/context/AppContext';
 import { Dashboard } from './Dashboard';
 import { useLanguage } from '@/i18n/LanguageContext';
+import { Logo } from '@/components/ui-custom/Logo';
 
 export const Home = () => {
   const { prefs } = useAccessibility();
@@ -36,14 +37,14 @@ export const Home = () => {
   }
 
   const faqs = [
-    { q: "Is Saksham AI completely free?", a: "Yes, Saksham AI is completely free for all job seekers and learners." },
+    { q: "Is Saksham Sathi completely free?", a: "Yes, Saksham Sathi is completely free for all job seekers and learners." },
     { q: "Do I need a disability certificate to apply for jobs?", a: "Some government and corporate schemes require it, but many private employers hire based on skills alone." },
     { q: "How does the AI Accessibility Audit work?", a: "Employers can scan their company website and policies, and our AI will provide actionable feedback to make them compliant with WCAG standards." },
     { q: "Can I use voice commands?", a: "Yes! Enable the voice assistant from the Accessibility settings to navigate the entire platform using your voice." }
   ];
 
   return (
-    <div className="flex flex-col min-h-screen bg-slate-50/50 dark:bg-slate-950">
+    <div className="flex flex-col min-h-screen bg-slate-50/50 dark:bg-[#070B14]">
       {/* V2 Hero Section: 2-Column Split */}
       <section className="relative overflow-hidden px-4 py-16 md:py-24 bg-background border-b border-border">
         
@@ -155,7 +156,7 @@ export const Home = () => {
         </motion.div>
       </section>
 
-      {/* HOW SAKSHAM AI WORKS */}
+      {/* HOW SAKSHAM SATHI WORKS */}
       <section className="py-24 container mx-auto px-4 relative overflow-hidden">
         <motion.h2 
           initial={{ opacity: 0, y: 20 }}
@@ -163,7 +164,7 @@ export const Home = () => {
           viewport={{ once: true }}
           className="font-heading text-3xl md:text-4xl font-bold text-center mb-16 text-foreground"
         >
-          How Saksham AI Works
+          How Saksham Sathi Works
         </motion.h2>
         
         <div className="relative max-w-5xl mx-auto">
@@ -304,9 +305,9 @@ export const Home = () => {
       <footer className="border-t border-border bg-background py-16">
         <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12">
           <div className="md:col-span-2">
-            <h2 className="font-heading text-2xl font-bold tracking-tight text-primary mb-4">Saksham AI</h2>
-            <p className="text-sm text-muted-foreground max-w-sm leading-relaxed">
-              Empowering every individual to achieve their full potential through accessible AI and inclusive opportunities.
+            <Logo size="lg" className="mb-4" />
+            <p className="text-sm text-muted-foreground max-w-sm leading-relaxed mt-2">
+              Empowering every individual to achieve their full potential through accessible AI and inclusive opportunities. Saath Chalenge, Aage Badhenge.
             </p>
           </div>
           <div>
@@ -329,7 +330,7 @@ export const Home = () => {
           </div>
         </div>
         <div className="container mx-auto px-4 mt-16 pt-8 border-t border-border text-center text-xs text-muted-foreground">
-          &copy; {new Date().getFullYear()} Saksham AI. All rights reserved.
+          &copy; {new Date().getFullYear()} Saksham Sathi. All rights reserved.
         </div>
       </footer>
     </div>

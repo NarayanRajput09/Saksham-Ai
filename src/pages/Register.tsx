@@ -8,6 +8,9 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription, CardFooter }
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Progress } from '@/components/ui/progress';
 import { useAppContext } from '@/context/AppContext';
+import { registerUser } from '@/lib/api/auth';
+import { toast } from 'sonner';
+import { Logo } from '@/components/ui-custom/Logo';
 
 export const Register = () => {
   const navigate = useNavigate();
@@ -28,20 +31,40 @@ export const Register = () => {
     setFormData(prev => ({ ...prev, [field]: value }));
   };
 
-  const handleComplete = () => {
+  const handleComplete = async () => {
     setIsGenerating(true);
-    // Simulate AI processing
-    setTimeout(() => {
+    try {
+      const data = await registerUser({
+        ...formData,
+        email: formData.email || `guest_${Date.now()}@saksham.ai`,
+        password: 'sakshamUser2026', // Standard password for quick onboarding
+        role: 'user',
+      });
+      
+      if (data?.requiresVerification) {
+        toast.success('Registration successful. Verification code sent to your email.');
+        navigate(`/verify-email?email=${encodeURIComponent(formData.email || data.email || '')}`);
+        return;
+      }
+
+      setCandidateProfile(data.profile);
+      setWorkspaceMode('candidate');
+      navigate('/assessment');
+    } catch (err: any) {
+      toast.error(err.message || 'Registration failed. Saving offline profile.');
+      
+      // Offline fallback: save locally if network fails
       setCandidateProfile({
         ...formData,
         id: Math.random().toString(36).substr(2, 9),
         accommodations: formData.accessibilityNeeds || [],
-        aiSummary: "Based on your profile, you possess strong potential in technical and communication fields. Your required accommodations are noted, and we will prioritize employers with accessible infrastructure."
+        aiSummary: "Offline Mode: Profile created locally. System will sync once network is restored."
       });
       setWorkspaceMode('candidate');
-      setIsGenerating(false);
       navigate('/assessment');
-    }, 2000);
+    } finally {
+      setIsGenerating(false);
+    }
   };
 
   const SkillBadge = ({ skill, field }: { skill: string, field: 'skills' | 'accessibilityNeeds' }) => {
@@ -78,7 +101,10 @@ export const Register = () => {
 
   return (
     <div className="container mx-auto px-4 py-8 md:py-16 max-w-3xl">
-      <div className="mb-8">
+      <div className="flex justify-center mb-6">
+        <Logo size="lg" />
+      </div>
+      <div className="mb-8 text-center">
         <h1 className="text-3xl font-bold mb-2">Create Your Profile</h1>
         <p className="text-muted-foreground">Step {step} of {totalSteps}</p>
         <Progress value={(step / totalSteps) * 100} className="mt-4" />

@@ -77,7 +77,7 @@ export const Interview = () => {
               key={m.id}
               variant={mode === m.id ? 'default' : 'ghost'} 
               onClick={() => { setMode(m.id as any); setStatus('idle'); }}
-              className={`rounded-xl transition-all ${mode === m.id ? 'shadow-md bg-white dark:bg-slate-800 text-primary hover:bg-white dark:hover:bg-slate-800' : 'hover:bg-muted/50'}`}
+              className={`rounded-xl transition-all ${mode === m.id ? 'shadow-md bg-white dark:bg-[#0F1726] text-primary hover:bg-white dark:hover:bg-[#0F1726]' : 'hover:bg-muted/50'}`}
             >
               <m.icon className="mr-2 h-4 w-4" /> {m.label}
             </Button>
@@ -121,7 +121,7 @@ export const Interview = () => {
                       <div className="relative">
                         <Textarea 
                           placeholder="Type your answer here..." 
-                          className="min-h-[180px] resize-none text-lg p-4 bg-muted/20 border-border/50 focus:bg-white dark:focus:bg-slate-900 transition-colors rounded-xl"
+                          className="min-h-[180px] resize-none text-lg p-4 bg-muted/20 border-border/50 focus:bg-white dark:focus:bg-[#0F1726] transition-colors rounded-xl"
                           value={answer}
                           onChange={e => setAnswer(e.target.value)}
                           disabled={status !== 'idle' && status !== 'recording'}
@@ -252,7 +252,7 @@ export const Interview = () => {
                         ))}
                       </div>
 
-                      <div className="bg-white/80 dark:bg-slate-900/80 backdrop-blur rounded-xl p-5 border shadow-sm space-y-4">
+                      <div className="bg-white/80 dark:bg-[#0F1726]/90 backdrop-blur rounded-xl p-5 border border-border/50 dark:border-white/[0.08] shadow-sm space-y-4">
                         <h4 className="font-bold text-base flex items-center gap-2">
                           Actionable Suggestions
                         </h4>
@@ -286,7 +286,7 @@ export const Interview = () => {
               <CardContent className="pt-6">
                 <motion.div variants={containerVariants} initial="hidden" animate="visible" className="space-y-4">
                   {[1, 2, 3].map((i) => (
-                    <motion.div key={i} variants={itemVariants} whileHover={prefs.reducedMotion ? {} : { x: 5 }} className="flex items-center gap-4 p-4 rounded-xl border bg-white dark:bg-slate-900 hover:border-primary/30 hover:shadow-sm transition-all cursor-pointer">
+                    <motion.div key={i} variants={itemVariants} whileHover={prefs.reducedMotion ? {} : { x: 5 }} className="flex items-center gap-4 p-4 rounded-xl border bg-white dark:bg-[#0F1726] border-border/50 dark:border-white/[0.08] hover:border-primary/30 hover:shadow-sm transition-all cursor-pointer">
                       <div className="bg-primary/10 p-2.5 rounded-full">
                         <MessageSquare className="h-5 w-5 text-primary" />
                       </div>

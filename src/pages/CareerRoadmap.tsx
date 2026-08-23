@@ -83,7 +83,7 @@ export const CareerRoadmap = () => {
                 <div className={`w-full md:w-1/2 pl-20 pr-4 md:px-12 ${isEven ? 'md:text-right' : 'md:text-left'}`}>
                   <Card className={`relative transition-all duration-300 ${isInProgress ? 'border-primary shadow-lg shadow-primary/20 scale-[1.02]' : isLocked ? 'opacity-70 bg-muted/50' : 'hover:border-emerald-500/50'}`}>
                     <CardContent className="p-6">
-                      <div className={`inline-flex items-center justify-center p-2 rounded-lg mb-4 ${isCompleted ? 'bg-emerald-100 text-emerald-600' : isInProgress ? 'bg-primary/10 text-primary' : 'bg-slate-200 text-slate-500'}`}>
+                      <div className={`inline-flex items-center justify-center p-2 rounded-lg mb-4 ${isCompleted ? 'bg-emerald-100 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400' : isInProgress ? 'bg-primary/10 text-primary' : 'bg-muted text-muted-foreground'}`}>
                         {step.icon}
                       </div>
                       <div className="mb-1 text-sm font-bold text-muted-foreground uppercase tracking-wider">Month {step.month}</div>
@@ -91,7 +91,7 @@ export const CareerRoadmap = () => {
                       <p className="text-muted-foreground text-sm mb-4">{step.description}</p>
                       
                       {!isLocked && (
-                        <Button variant={isInProgress ? 'default' : 'outline'} className={isInProgress ? 'w-full bg-gradient-to-r from-primary to-indigo-600' : 'w-full text-emerald-600 border-emerald-600 hover:bg-emerald-50'}>
+                        <Button variant={isInProgress ? 'default' : 'outline'} className={isInProgress ? 'w-full bg-gradient-to-r from-primary to-indigo-600' : 'w-full text-emerald-600 dark:text-emerald-400 border-emerald-600 dark:border-emerald-500/50 hover:bg-emerald-50 dark:hover:bg-emerald-950/30'}>
                           {isInProgress ? 'Continue Learning' : 'Review Notes'} <ChevronRight className="w-4 h-4 ml-1" />
                         </Button>
                       )}

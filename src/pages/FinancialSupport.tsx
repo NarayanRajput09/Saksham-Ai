@@ -95,10 +95,10 @@ export const FinancialSupport = () => {
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-4">
-            <div className="p-3 bg-white dark:bg-slate-900 rounded-lg shadow-sm border text-sm">
+            <div className="p-3 bg-white dark:bg-[#0F1726] border border-border/50 dark:border-white/[0.08] rounded-lg shadow-sm text-sm">
               <span className="font-semibold text-emerald-500">Good News!</span> You may qualify for the <strong>Skill India Disability Grant</strong> based on your recent course completions.
             </div>
-            <div className="p-3 bg-white dark:bg-slate-900 rounded-lg shadow-sm border text-sm">
+            <div className="p-3 bg-white dark:bg-[#0F1726] border border-border/50 dark:border-white/[0.08] rounded-lg shadow-sm text-sm">
               <span className="font-semibold text-blue-500">Suggestion:</span> Your healthcare expenses are below average this month. Consider adding to your emergency savings.
             </div>
             <Button className="w-full mt-2"><PiggyBank className="w-4 h-4 mr-2" /> Add to Savings</Button>
