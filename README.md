@@ -50,7 +50,7 @@ Saksham Sathi is a career platform built for people with disabilities in India �
 | Testing | Vitest + React Testing Library |
 | Linting | Oxlint |
 
-> **Note:** This is currently a frontend prototype — job listings, mentors, match scores, and "AI" responses are powered by local mock data (`src/data/mockData.ts`) and browser `localStorage`, with no backend or live model calls yet. See [Roadmap](#-roadmap) below.
+> **Note:** This is currently a frontend prototype — job listings, mentors, match scores, and "AI" responses are powered by local mock data (`apps/web/src/data/mockData.ts`) and browser `localStorage`, with no backend or live model calls yet. See [Roadmap](#-roadmap) below.
 
 ---
 
@@ -92,7 +92,6 @@ apps/
 ├── api/                # Express + Prisma backend
 │   ├── prisma/          # Database schema and migrations
 │   └── src/             # Controllers, routes, middleware, services, and RAG code
-└── rag/                # RAG and voice-related applications
 e2e/                    # Playwright end-to-end tests
 scripts/                # Development and audit utilities
 ```
@@ -114,7 +113,7 @@ or directly from `apps/api`.
 
 ## 🖥️ Backend & RAG Layer Setup
 
-A Node.js Express (TypeScript) backend is scaffolded under the `/backend` directory:
+A Node.js Express (TypeScript) backend is scaffolded under the `/apps/api` directory:
 - **Database:** PostgreSQL with Prisma ORM.
 - **Vector search:** `pgvector` extension for similarity query ranking.
 - **Cache & Rate limiting:** Redis.
@@ -122,20 +121,20 @@ A Node.js Express (TypeScript) backend is scaffolded under the `/backend` direct
 - **Auto-Fallback Mode:** Fail-safe design that automatically falls back to in-memory storage (`FallbackStore`) if PostgreSQL or Redis are offline, maintaining demo stability.
 
 ### 1. Environment Configurations
-Configure the configuration files in the root and backend folders:
+Configure the configuration files in the root and API folders:
 ```bash
 # In the Frontend root:
 cp .env.example .env
 
-# In the backend/ folder:
-cd backend
+# In the API folder:
+cd apps/api
 cp .env.example .env
 ```
 
 ### 2. Build & Launch Backend
-Navigate to the `/backend` directory:
+Navigate to the `/apps/api` directory:
 ```bash
-# Install backend dependencies
+# Install API dependencies
 npm install
 
 # Generate Prisma client artifacts
